@@ -1,0 +1,2 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+.card{transition:transform .3s,box-shadow .3s}.card:hover{transform:translateY(-6px);box-shadow:0 12px 28px rgba(3,105,161,.25)}
